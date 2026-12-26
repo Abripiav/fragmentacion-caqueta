@@ -1,0 +1,27 @@
+# Datos fuente y archivos geoespaciales originales: no publicar
+*.tif
+*.tiff
+*.img
+*.vrt
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.qix
+*.gdb/
+*.aux.xml
+
+# Temporales y respaldos
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+
+# Entornos locales
+.venv/
+venv/
+.env
