@@ -1,0 +1,5236 @@
+{
+  "years": [
+    2012,
+    2014,
+    2016,
+    2018,
+    2020,
+    2022,
+    2024,
+    2026
+  ],
+  "mesh_long": [
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 3173530.852234195,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 34.23109288326312,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270901.35,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6979742.1,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 75.2865534482254,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010015,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 77552690,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2074,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3365.352989392479,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 58.77,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5348173.5,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 65.76890711673687,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 3065449.361712924,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 33.06527540739548,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.25,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6850738.89,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 73.89506118457888,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010025,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 76119321,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 1966,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3484.607777212614,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 64.08,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5266862.64,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 66.93472459260452,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 2981157.09507162,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 32.15606221143815,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.25,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6748096.59,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 72.7879165158925,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010025,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 74978851,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2126,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3174.081180620884,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 60.03,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5195769.93,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 67.84393778856185,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 2957676.745633719,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 31.90279198010291,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6698794.77,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 72.25612345236912,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 74431053,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2223,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3013.402955465586,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 57.96,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5178032.1,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 68.0972080198971,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 2860652.752510549,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 30.85624885321898,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6575609.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 70.92739359317522,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 73062328,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2130,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3087.14061971831,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 59.85,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5093971.38,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 69.14375114678103,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 1554876.526842792,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.77157669912371,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6469282.53,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 69.78050428255392,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 71880917,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2269,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 2851.160215954164,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 58.59,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 3326177.97,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.2284233008763,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 1544016.044731961,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.6544308000335,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6436124.19,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 69.42284395845422,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 71512491,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2286,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 2815.452401574804,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 57.69,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 3340350.99,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.3455691999665,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 1519248.351808269,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.38727565661287,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6380275.41,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 68.8204346473918,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 70891949,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2442,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 2612.725393120393,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 56.16,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 3322171.26,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.61272434338713,
+      "Unidad": null
+    }
+  ],
+  "complementary_long": [
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270901.35,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6979742.1,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010015,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 77552690,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2074,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 34.23109288326312,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 65.76890711673687,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.6576890711673687,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 46844640,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.052867917745668,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6694414.38,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.91205927221867,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.087940727781332,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 57.68774036194442,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 3227.779353905497,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 23.265,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 1927,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.25,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6850738.89,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010025,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 76119321,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 1966,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 33.06527540739548,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 66.93472459260452,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.669347245926045,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 42706980,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 4.606561351674267,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6588907.38,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 96.17805445216727,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 3.821945547832724,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 56.81068031970675,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 3351.427965412004,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 27.315,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 1815,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.25,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6748096.59,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010025,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 74978851,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2126,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 32.15606221143815,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 67.84393778856185,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.6784393778856183,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 45170220,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 4.872257174321949,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6473562.93,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.93168745677364,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.068312543226356,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 56.04384330554235,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 3044.949637817498,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 24.435,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 1985,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6698794.77,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 74431053,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2223,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 31.90279198010291,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 68.0972080198971,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.6809720801989709,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 45595980,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 4.918181363857119,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6422842.53,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.88056882656221,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.119431173437786,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 55.85251369895754,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2889.267894736842,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 22.77,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 2078,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6575609.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 73062328,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2130,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 30.85624885321898,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 69.14375114678103,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.6914375114678102,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 46897170,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.05853339508525,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6291221.85,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.67511317186607,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.324886828133919,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 54.94579809258959,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2953.625281690141,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 24.3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 1980,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6469282.53,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 71880917,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2269,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.77157669912371,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.2284233008763,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.8322842330087629,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 48644100,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.246964887729184,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6175711.35,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.4620751429757,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.537924857024292,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 35.87760698405014,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2721.776707800793,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 23.58,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 2124,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6436124.19,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 71512491,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2286,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.6544308000335,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.3455691999665,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.8334556919996651,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 48784050,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.262060505410211,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6141550.23,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.42311566240924,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.576884337590757,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 36.03048336226061,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2686.592401574802,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 23.22,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 2145,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6380275.41,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 70891949,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2442,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.38727565661287,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.61272434338713,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.8361272434338713,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 49698360,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.360681971662022,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6080930.1,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.30826977263666,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.691730227363336,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 35.83438886163588,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2490.143366093366,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 22.5,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 2293,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    }
+  ],
+  "all_metrics_long": [
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270901.35,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6979742.1,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010015,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 77552690,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2074,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 34.23109288326312,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 65.76890711673687,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.6576890711673687,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 46844640,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.052867917745668,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6694414.38,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.91205927221867,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.087940727781332,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 57.68774036194442,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 3227.779353905497,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 23.265,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 1927,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 3173530.852234195,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 34.23109288326312,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270901.35,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6979742.1,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 75.2865534482254,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010015,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 77552690,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2074,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3365.352989392479,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 58.77,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5348173.5,
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2012,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 65.76890711673687,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.25,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6850738.89,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010025,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 76119321,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 1966,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 33.06527540739548,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 66.93472459260452,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.669347245926045,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 42706980,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 4.606561351674267,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6588907.38,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 96.17805445216727,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 3.821945547832724,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 56.81068031970675,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 3351.427965412004,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 27.315,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 1815,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 3065449.361712924,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 33.06527540739548,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.25,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6850738.89,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 73.89506118457888,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010025,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 76119321,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 1966,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3484.607777212614,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 64.08,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5266862.64,
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2014,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 66.93472459260452,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.25,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6748096.59,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010025,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 74978851,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2126,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 32.15606221143815,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 67.84393778856185,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.6784393778856183,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 45170220,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 4.872257174321949,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6473562.93,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.93168745677364,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.068312543226356,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 56.04384330554235,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 3044.949637817498,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 24.435,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 1985,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 2981157.09507162,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 32.15606221143815,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.25,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6748096.59,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 72.7879165158925,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010025,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 74978851,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2126,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3174.081180620884,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 60.03,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5195769.93,
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2016,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 67.84393778856185,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6698794.77,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 74431053,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2223,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 31.90279198010291,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 68.0972080198971,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.6809720801989709,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 45595980,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 4.918181363857119,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6422842.53,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.88056882656221,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.119431173437786,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 55.85251369895754,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2889.267894736842,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 22.77,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 2078,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 2957676.745633719,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 31.90279198010291,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6698794.77,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 72.25612345236912,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 74431053,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2223,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3013.402955465586,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 57.96,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5178032.1,
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2018,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 68.0972080198971,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6575609.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 73062328,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2130,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 30.85624885321898,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 69.14375114678103,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.6914375114678102,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 46897170,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.05853339508525,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6291221.85,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.67511317186607,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.324886828133919,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 54.94579809258959,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2953.625281690141,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 24.3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 1980,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 2860652.752510549,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 30.85624885321898,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6575609.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 70.92739359317522,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 73062328,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2130,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 3087.14061971831,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 59.85,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 5093971.38,
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2020,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 69.14375114678103,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6469282.53,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 71880917,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2269,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.77157669912371,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.2284233008763,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.8322842330087629,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 48644100,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.246964887729184,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6175711.35,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.4620751429757,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.537924857024292,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 35.87760698405014,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2721.776707800793,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 23.58,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 2124,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 1554876.526842792,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.77157669912371,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6469282.53,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 69.78050428255392,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 71880917,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2269,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 2851.160215954164,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 58.59,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 3326177.97,
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2022,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.2284233008763,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6436124.19,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 71512491,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2286,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.6544308000335,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.3455691999665,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.8334556919996651,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 48784050,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.262060505410211,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6141550.23,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.42311566240924,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.576884337590757,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 36.03048336226061,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2686.592401574802,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 23.22,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 2145,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 1544016.044731961,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.6544308000335,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6436124.19,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 69.42284395845422,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 71512491,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2286,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 2815.452401574804,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 57.69,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 3340350.99,
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2024,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.3455691999665,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "valid_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "foreground_area",
+      "Valor": 6380275.41,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "foreground_pixels",
+      "Valor": 70891949,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "number_of_patches",
+      "Valor": 2442,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.38727565661287,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.61272434338713,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "division",
+      "Valor": 0.8361272434338713,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_length_m",
+      "Valor": 49698360,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_density_m_ha",
+      "Valor": 5.360681971662022,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "core_area",
+      "Valor": 6080930.1,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "core_percent_foreground",
+      "Valor": 95.30826977263666,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_percent_foreground",
+      "Valor": 4.691730227363336,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "lpi_percent",
+      "Valor": 35.83438886163588,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "core_area_mean_patch",
+      "Valor": 2490.143366093366,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "core_area_median_patch",
+      "Valor": 22.5,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "patches_with_core",
+      "Valor": 2293,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_pixels",
+      "Valor": 3,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "edge_depth_m_nominal",
+      "Valor": 90,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "block_size_pixels",
+      "Valor": 2048,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "processing_method",
+      "Valor": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "complementarias",
+      "Metrica": "regional_identity_check",
+      "Valor": "DIVISION * 100 == fragmentation_percent",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "mesh",
+      "Valor": 1519248.351808269,
+      "Unidad": "ha"
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "mesh_percent_landscape",
+      "Valor": 16.38727565661287,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "landscape_area",
+      "Valor": 9270902.52,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "foreground_area",
+      "Valor": 6380275.41,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "foreground_percent",
+      "Valor": 68.8204346473918,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "valid_pixels",
+      "Valor": 103010028,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "foreground_pixels",
+      "Valor": 70891949,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "number_of_patches",
+      "Valor": 2442,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "connectivity",
+      "Valor": 8,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "pixel_area_m2",
+      "Valor": 900,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_area_mean",
+      "Valor": 2612.725393120393,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_area_median",
+      "Valor": 56.16,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_area_min",
+      "Valor": 0.09,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_area_max",
+      "Valor": 3322171.26,
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_id_raster",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\mesh_patch_ids.tif",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "patch_statistics_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\regional_patch_statistics.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "summary_csv",
+      "Valor": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\mesh_regional_summary.csv",
+      "Unidad": null
+    },
+    {
+      "Anio": 2026,
+      "Familia": "mesh",
+      "Metrica": "fragmentation_percent",
+      "Valor": 83.61272434338713,
+      "Unidad": null
+    }
+  ],
+  "time_series": [
+    {
+      "Anio": 2012,
+      "valid_area": 9270901.35,
+      "foreground_area": 6979742.1,
+      "valid_pixels": 103010015,
+      "foreground_pixels": 77552690,
+      "number_of_patches": 2074,
+      "mesh_percent_landscape": 34.23109288326312,
+      "fragmentation_percent": 65.76890711673687,
+      "division": 0.6576890711673687,
+      "edge_length_m": 46844640,
+      "edge_density_m_ha": 5.052867917745668,
+      "core_area": 6694414.38,
+      "core_percent_foreground": 95.91205927221867,
+      "edge_percent_foreground": 4.087940727781332,
+      "lpi_percent": 57.68774036194442,
+      "core_area_mean_patch": 3227.779353905497,
+      "core_area_median_patch": 23.265,
+      "patches_with_core": 1927,
+      "edge_depth_pixels": 3,
+      "edge_depth_m_nominal": 90,
+      "connectivity": 8,
+      "block_size_pixels": 2048,
+      "processing_method": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "regional_identity_check": "DIVISION * 100 == fragmentation_percent",
+      "mesh": 3173530.852234195,
+      "landscape_area": 9270901.35,
+      "foreground_percent": 75.2865534482254,
+      "pixel_area_m2": 900,
+      "patch_area_mean": 3365.352989392479,
+      "patch_area_median": 58.77,
+      "patch_area_min": 0.09,
+      "patch_area_max": 5348173.5,
+      "patch_id_raster": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\mesh_patch_ids.tif",
+      "patch_statistics_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\regional_patch_statistics.csv",
+      "summary_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\mesh_regional_summary.csv"
+    },
+    {
+      "Anio": 2014,
+      "valid_area": 9270902.25,
+      "foreground_area": 6850738.89,
+      "valid_pixels": 103010025,
+      "foreground_pixels": 76119321,
+      "number_of_patches": 1966,
+      "mesh_percent_landscape": 33.06527540739548,
+      "fragmentation_percent": 66.93472459260452,
+      "division": 0.669347245926045,
+      "edge_length_m": 42706980,
+      "edge_density_m_ha": 4.606561351674267,
+      "core_area": 6588907.38,
+      "core_percent_foreground": 96.17805445216727,
+      "edge_percent_foreground": 3.821945547832724,
+      "lpi_percent": 56.81068031970675,
+      "core_area_mean_patch": 3351.427965412004,
+      "core_area_median_patch": 27.315,
+      "patches_with_core": 1815,
+      "edge_depth_pixels": 3,
+      "edge_depth_m_nominal": 90,
+      "connectivity": 8,
+      "block_size_pixels": 2048,
+      "processing_method": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "regional_identity_check": "DIVISION * 100 == fragmentation_percent",
+      "mesh": 3065449.361712924,
+      "landscape_area": 9270902.25,
+      "foreground_percent": 73.89506118457888,
+      "pixel_area_m2": 900,
+      "patch_area_mean": 3484.607777212614,
+      "patch_area_median": 64.08,
+      "patch_area_min": 0.09,
+      "patch_area_max": 5266862.64,
+      "patch_id_raster": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\mesh_patch_ids.tif",
+      "patch_statistics_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\regional_patch_statistics.csv",
+      "summary_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\mesh_regional_summary.csv"
+    },
+    {
+      "Anio": 2016,
+      "valid_area": 9270902.25,
+      "foreground_area": 6748096.59,
+      "valid_pixels": 103010025,
+      "foreground_pixels": 74978851,
+      "number_of_patches": 2126,
+      "mesh_percent_landscape": 32.15606221143815,
+      "fragmentation_percent": 67.84393778856185,
+      "division": 0.6784393778856183,
+      "edge_length_m": 45170220,
+      "edge_density_m_ha": 4.872257174321949,
+      "core_area": 6473562.93,
+      "core_percent_foreground": 95.93168745677364,
+      "edge_percent_foreground": 4.068312543226356,
+      "lpi_percent": 56.04384330554235,
+      "core_area_mean_patch": 3044.949637817498,
+      "core_area_median_patch": 24.435,
+      "patches_with_core": 1985,
+      "edge_depth_pixels": 3,
+      "edge_depth_m_nominal": 90,
+      "connectivity": 8,
+      "block_size_pixels": 2048,
+      "processing_method": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "regional_identity_check": "DIVISION * 100 == fragmentation_percent",
+      "mesh": 2981157.09507162,
+      "landscape_area": 9270902.25,
+      "foreground_percent": 72.7879165158925,
+      "pixel_area_m2": 900,
+      "patch_area_mean": 3174.081180620884,
+      "patch_area_median": 60.03,
+      "patch_area_min": 0.09,
+      "patch_area_max": 5195769.93,
+      "patch_id_raster": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\mesh_patch_ids.tif",
+      "patch_statistics_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\regional_patch_statistics.csv",
+      "summary_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\mesh_regional_summary.csv"
+    },
+    {
+      "Anio": 2018,
+      "valid_area": 9270902.52,
+      "foreground_area": 6698794.77,
+      "valid_pixels": 103010028,
+      "foreground_pixels": 74431053,
+      "number_of_patches": 2223,
+      "mesh_percent_landscape": 31.90279198010291,
+      "fragmentation_percent": 68.0972080198971,
+      "division": 0.6809720801989709,
+      "edge_length_m": 45595980,
+      "edge_density_m_ha": 4.918181363857119,
+      "core_area": 6422842.53,
+      "core_percent_foreground": 95.88056882656221,
+      "edge_percent_foreground": 4.119431173437786,
+      "lpi_percent": 55.85251369895754,
+      "core_area_mean_patch": 2889.267894736842,
+      "core_area_median_patch": 22.77,
+      "patches_with_core": 2078,
+      "edge_depth_pixels": 3,
+      "edge_depth_m_nominal": 90,
+      "connectivity": 8,
+      "block_size_pixels": 2048,
+      "processing_method": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "regional_identity_check": "DIVISION * 100 == fragmentation_percent",
+      "mesh": 2957676.745633719,
+      "landscape_area": 9270902.52,
+      "foreground_percent": 72.25612345236912,
+      "pixel_area_m2": 900,
+      "patch_area_mean": 3013.402955465586,
+      "patch_area_median": 57.96,
+      "patch_area_min": 0.09,
+      "patch_area_max": 5178032.1,
+      "patch_id_raster": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\mesh_patch_ids.tif",
+      "patch_statistics_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\regional_patch_statistics.csv",
+      "summary_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\mesh_regional_summary.csv"
+    },
+    {
+      "Anio": 2020,
+      "valid_area": 9270902.52,
+      "foreground_area": 6575609.52,
+      "valid_pixels": 103010028,
+      "foreground_pixels": 73062328,
+      "number_of_patches": 2130,
+      "mesh_percent_landscape": 30.85624885321898,
+      "fragmentation_percent": 69.14375114678103,
+      "division": 0.6914375114678102,
+      "edge_length_m": 46897170,
+      "edge_density_m_ha": 5.05853339508525,
+      "core_area": 6291221.85,
+      "core_percent_foreground": 95.67511317186607,
+      "edge_percent_foreground": 4.324886828133919,
+      "lpi_percent": 54.94579809258959,
+      "core_area_mean_patch": 2953.625281690141,
+      "core_area_median_patch": 24.3,
+      "patches_with_core": 1980,
+      "edge_depth_pixels": 3,
+      "edge_depth_m_nominal": 90,
+      "connectivity": 8,
+      "block_size_pixels": 2048,
+      "processing_method": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "regional_identity_check": "DIVISION * 100 == fragmentation_percent",
+      "mesh": 2860652.752510549,
+      "landscape_area": 9270902.52,
+      "foreground_percent": 70.92739359317522,
+      "pixel_area_m2": 900,
+      "patch_area_mean": 3087.14061971831,
+      "patch_area_median": 59.85,
+      "patch_area_min": 0.09,
+      "patch_area_max": 5093971.38,
+      "patch_id_raster": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\mesh_patch_ids.tif",
+      "patch_statistics_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\regional_patch_statistics.csv",
+      "summary_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\mesh_regional_summary.csv"
+    },
+    {
+      "Anio": 2022,
+      "valid_area": 9270902.52,
+      "foreground_area": 6469282.53,
+      "valid_pixels": 103010028,
+      "foreground_pixels": 71880917,
+      "number_of_patches": 2269,
+      "mesh_percent_landscape": 16.77157669912371,
+      "fragmentation_percent": 83.2284233008763,
+      "division": 0.8322842330087629,
+      "edge_length_m": 48644100,
+      "edge_density_m_ha": 5.246964887729184,
+      "core_area": 6175711.35,
+      "core_percent_foreground": 95.4620751429757,
+      "edge_percent_foreground": 4.537924857024292,
+      "lpi_percent": 35.87760698405014,
+      "core_area_mean_patch": 2721.776707800793,
+      "core_area_median_patch": 23.58,
+      "patches_with_core": 2124,
+      "edge_depth_pixels": 3,
+      "edge_depth_m_nominal": 90,
+      "connectivity": 8,
+      "block_size_pixels": 2048,
+      "processing_method": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "regional_identity_check": "DIVISION * 100 == fragmentation_percent",
+      "mesh": 1554876.526842792,
+      "landscape_area": 9270902.52,
+      "foreground_percent": 69.78050428255392,
+      "pixel_area_m2": 900,
+      "patch_area_mean": 2851.160215954164,
+      "patch_area_median": 58.59,
+      "patch_area_min": 0.09,
+      "patch_area_max": 3326177.97,
+      "patch_id_raster": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\mesh_patch_ids.tif",
+      "patch_statistics_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\regional_patch_statistics.csv",
+      "summary_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\mesh_regional_summary.csv"
+    },
+    {
+      "Anio": 2024,
+      "valid_area": 9270902.52,
+      "foreground_area": 6436124.19,
+      "valid_pixels": 103010028,
+      "foreground_pixels": 71512491,
+      "number_of_patches": 2286,
+      "mesh_percent_landscape": 16.6544308000335,
+      "fragmentation_percent": 83.3455691999665,
+      "division": 0.8334556919996651,
+      "edge_length_m": 48784050,
+      "edge_density_m_ha": 5.262060505410211,
+      "core_area": 6141550.23,
+      "core_percent_foreground": 95.42311566240924,
+      "edge_percent_foreground": 4.576884337590757,
+      "lpi_percent": 36.03048336226061,
+      "core_area_mean_patch": 2686.592401574802,
+      "core_area_median_patch": 23.22,
+      "patches_with_core": 2145,
+      "edge_depth_pixels": 3,
+      "edge_depth_m_nominal": 90,
+      "connectivity": 8,
+      "block_size_pixels": 2048,
+      "processing_method": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "regional_identity_check": "DIVISION * 100 == fragmentation_percent",
+      "mesh": 1544016.044731961,
+      "landscape_area": 9270902.52,
+      "foreground_percent": 69.42284395845422,
+      "pixel_area_m2": 900,
+      "patch_area_mean": 2815.452401574804,
+      "patch_area_median": 57.69,
+      "patch_area_min": 0.09,
+      "patch_area_max": 3340350.99,
+      "patch_id_raster": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\mesh_patch_ids.tif",
+      "patch_statistics_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\regional_patch_statistics.csv",
+      "summary_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\mesh_regional_summary.csv"
+    },
+    {
+      "Anio": 2026,
+      "valid_area": 9270902.52,
+      "foreground_area": 6380275.41,
+      "valid_pixels": 103010028,
+      "foreground_pixels": 70891949,
+      "number_of_patches": 2442,
+      "mesh_percent_landscape": 16.38727565661287,
+      "fragmentation_percent": 83.61272434338713,
+      "division": 0.8361272434338713,
+      "edge_length_m": 49698360,
+      "edge_density_m_ha": 5.360681971662022,
+      "core_area": 6080930.1,
+      "core_percent_foreground": 95.30826977263666,
+      "edge_percent_foreground": 4.691730227363336,
+      "lpi_percent": 35.83438886163588,
+      "core_area_mean_patch": 2490.143366093366,
+      "core_area_median_patch": 22.5,
+      "patches_with_core": 2293,
+      "edge_depth_pixels": 3,
+      "edge_depth_m_nominal": 90,
+      "connectivity": 8,
+      "block_size_pixels": 2048,
+      "processing_method": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling.",
+      "regional_identity_check": "DIVISION * 100 == fragmentation_percent",
+      "mesh": 1519248.351808269,
+      "landscape_area": 9270902.52,
+      "foreground_percent": 68.8204346473918,
+      "pixel_area_m2": 900,
+      "patch_area_mean": 2612.725393120393,
+      "patch_area_median": 56.16,
+      "patch_area_min": 0.09,
+      "patch_area_max": 3322171.26,
+      "patch_id_raster": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\mesh_patch_ids.tif",
+      "patch_statistics_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\regional_patch_statistics.csv",
+      "summary_csv": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\mesh_regional_summary.csv"
+    }
+  ],
+  "source_metadata": [
+    {
+      "Anio": 2012,
+      "Tipo_salida": "MESH regional",
+      "Archivo_origen": "Tablas/2012.csv",
+      "Ruta_patch_ID": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\mesh_patch_ids.tif",
+      "Ruta_estadisticas_parches": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\regional_patch_statistics.csv",
+      "Ruta_resumen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2012_BinM\\mesh_regional_summary.csv",
+      "Metodo_procesamiento": null
+    },
+    {
+      "Anio": 2012,
+      "Tipo_salida": "Complementarias",
+      "Archivo_origen": "Tablas/2012l.csv",
+      "Ruta_patch_ID": null,
+      "Ruta_estadisticas_parches": null,
+      "Ruta_resumen": null,
+      "Metodo_procesamiento": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling."
+    },
+    {
+      "Anio": 2014,
+      "Tipo_salida": "MESH regional",
+      "Archivo_origen": "Tablas/2014.csv",
+      "Ruta_patch_ID": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\mesh_patch_ids.tif",
+      "Ruta_estadisticas_parches": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\regional_patch_statistics.csv",
+      "Ruta_resumen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2014_BinM\\mesh_regional_summary.csv",
+      "Metodo_procesamiento": null
+    },
+    {
+      "Anio": 2014,
+      "Tipo_salida": "Complementarias",
+      "Archivo_origen": "Tablas/2014l.csv",
+      "Ruta_patch_ID": null,
+      "Ruta_estadisticas_parches": null,
+      "Ruta_resumen": null,
+      "Metodo_procesamiento": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling."
+    },
+    {
+      "Anio": 2016,
+      "Tipo_salida": "MESH regional",
+      "Archivo_origen": "Tablas/2016.csv",
+      "Ruta_patch_ID": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\mesh_patch_ids.tif",
+      "Ruta_estadisticas_parches": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\regional_patch_statistics.csv",
+      "Ruta_resumen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2016_BinM\\mesh_regional_summary.csv",
+      "Metodo_procesamiento": null
+    },
+    {
+      "Anio": 2016,
+      "Tipo_salida": "Complementarias",
+      "Archivo_origen": "Tablas/2016l.csv",
+      "Ruta_patch_ID": null,
+      "Ruta_estadisticas_parches": null,
+      "Ruta_resumen": null,
+      "Metodo_procesamiento": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling."
+    },
+    {
+      "Anio": 2018,
+      "Tipo_salida": "MESH regional",
+      "Archivo_origen": "Tablas/2018.csv",
+      "Ruta_patch_ID": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\mesh_patch_ids.tif",
+      "Ruta_estadisticas_parches": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\regional_patch_statistics.csv",
+      "Ruta_resumen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2018_BinM\\mesh_regional_summary.csv",
+      "Metodo_procesamiento": null
+    },
+    {
+      "Anio": 2018,
+      "Tipo_salida": "Complementarias",
+      "Archivo_origen": "Tablas/2018l.csv",
+      "Ruta_patch_ID": null,
+      "Ruta_estadisticas_parches": null,
+      "Ruta_resumen": null,
+      "Metodo_procesamiento": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling."
+    },
+    {
+      "Anio": 2020,
+      "Tipo_salida": "MESH regional",
+      "Archivo_origen": "Tablas/2020.csv",
+      "Ruta_patch_ID": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\mesh_patch_ids.tif",
+      "Ruta_estadisticas_parches": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\regional_patch_statistics.csv",
+      "Ruta_resumen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2020_BinM\\mesh_regional_summary.csv",
+      "Metodo_procesamiento": null
+    },
+    {
+      "Anio": 2020,
+      "Tipo_salida": "Complementarias",
+      "Archivo_origen": "Tablas/2020l.csv",
+      "Ruta_patch_ID": null,
+      "Ruta_estadisticas_parches": null,
+      "Ruta_resumen": null,
+      "Metodo_procesamiento": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling."
+    },
+    {
+      "Anio": 2022,
+      "Tipo_salida": "MESH regional",
+      "Archivo_origen": "Tablas/2022.csv",
+      "Ruta_patch_ID": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\mesh_patch_ids.tif",
+      "Ruta_estadisticas_parches": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\regional_patch_statistics.csv",
+      "Ruta_resumen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2022_BinM\\mesh_regional_summary.csv",
+      "Metodo_procesamiento": null
+    },
+    {
+      "Anio": 2022,
+      "Tipo_salida": "Complementarias",
+      "Archivo_origen": "Tablas/2022l.csv",
+      "Ruta_patch_ID": null,
+      "Ruta_estadisticas_parches": null,
+      "Ruta_resumen": null,
+      "Metodo_procesamiento": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling."
+    },
+    {
+      "Anio": 2024,
+      "Tipo_salida": "MESH regional",
+      "Archivo_origen": "Tablas/2024.csv",
+      "Ruta_patch_ID": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\mesh_patch_ids.tif",
+      "Ruta_estadisticas_parches": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\regional_patch_statistics.csv",
+      "Ruta_resumen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\Structural\\Caqueta_2024_BinM\\mesh_regional_summary.csv",
+      "Metodo_procesamiento": null
+    },
+    {
+      "Anio": 2024,
+      "Tipo_salida": "Complementarias",
+      "Archivo_origen": "Tablas/2024l.csv",
+      "Ruta_patch_ID": null,
+      "Ruta_estadisticas_parches": null,
+      "Ruta_resumen": null,
+      "Metodo_procesamiento": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling."
+    },
+    {
+      "Anio": 2026,
+      "Tipo_salida": "MESH regional",
+      "Archivo_origen": "Tablas/2026.csv",
+      "Ruta_patch_ID": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\mesh_patch_ids.tif",
+      "Ruta_estadisticas_parches": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\regional_patch_statistics.csv",
+      "Ruta_resumen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\3_RES_Struct\\mesh_regional_summary.csv",
+      "Metodo_procesamiento": null
+    },
+    {
+      "Anio": 2026,
+      "Tipo_salida": "Complementarias",
+      "Archivo_origen": "Tablas/2026l.csv",
+      "Ruta_patch_ID": null,
+      "Ruta_estadisticas_parches": null,
+      "Ruta_resumen": null,
+      "Metodo_procesamiento": "Reused MESH global patch IDs; blockwise accumulation; CORE halo; no relabelling."
+    }
+  ],
+  "metric_dictionary": [
+    {
+      "Metrica": "mesh",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Tamaño de malla efectiva reportado."
+    },
+    {
+      "Metrica": "mesh_percent_landscape",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "%",
+      "Descripcion": "MESH expresado como porcentaje del paisaje."
+    },
+    {
+      "Metrica": "fragmentation_percent",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "%",
+      "Descripcion": "Porcentaje de fragmentación reportado."
+    },
+    {
+      "Metrica": "landscape_area",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área del paisaje válido."
+    },
+    {
+      "Metrica": "foreground_area",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área de la clase foreground."
+    },
+    {
+      "Metrica": "foreground_percent",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "%",
+      "Descripcion": "Proporción de foreground respecto al paisaje."
+    },
+    {
+      "Metrica": "valid_pixels",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "píxeles",
+      "Descripcion": "Número de píxeles válidos."
+    },
+    {
+      "Metrica": "foreground_pixels",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "píxeles",
+      "Descripcion": "Número de píxeles foreground."
+    },
+    {
+      "Metrica": "number_of_patches",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "parches",
+      "Descripcion": "Número de parches identificados."
+    },
+    {
+      "Metrica": "patch_area_mean",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área media de parche."
+    },
+    {
+      "Metrica": "patch_area_median",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área mediana de parche."
+    },
+    {
+      "Metrica": "patch_area_min",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área mínima de parche."
+    },
+    {
+      "Metrica": "patch_area_max",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área máxima de parche."
+    },
+    {
+      "Metrica": "division",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "adimensional",
+      "Descripcion": "Índice DIVISION."
+    },
+    {
+      "Metrica": "edge_length_m",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "m",
+      "Descripcion": "Longitud total de borde."
+    },
+    {
+      "Metrica": "edge_density_m_ha",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "m/ha",
+      "Descripcion": "Densidad de borde."
+    },
+    {
+      "Metrica": "core_area",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área núcleo."
+    },
+    {
+      "Metrica": "core_percent_foreground",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "%",
+      "Descripcion": "Proporción del foreground clasificada como núcleo."
+    },
+    {
+      "Metrica": "edge_percent_foreground",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "%",
+      "Descripcion": "Proporción del foreground clasificada como borde."
+    },
+    {
+      "Metrica": "lpi_percent",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "%",
+      "Descripcion": "Índice del parche más grande."
+    },
+    {
+      "Metrica": "core_area_mean_patch",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área núcleo media por parche."
+    },
+    {
+      "Metrica": "core_area_median_patch",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "ha",
+      "Descripcion": "Área núcleo mediana por parche."
+    },
+    {
+      "Metrica": "patches_with_core",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "parches",
+      "Descripcion": "Número de parches con área núcleo."
+    },
+    {
+      "Metrica": "edge_depth_pixels",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "píxeles",
+      "Descripcion": "Profundidad de borde usada para CORE."
+    },
+    {
+      "Metrica": "edge_depth_m_nominal",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "m",
+      "Descripcion": "Profundidad nominal de borde."
+    },
+    {
+      "Metrica": "connectivity",
+      "Grupo": "Ambas",
+      "Unidad_referencial": "vecindad",
+      "Descripcion": "Regla de conectividad espacial."
+    },
+    {
+      "Metrica": "pixel_area_m2",
+      "Grupo": "MESH regional",
+      "Unidad_referencial": "m²",
+      "Descripcion": "Área de píxel."
+    },
+    {
+      "Metrica": "block_size_pixels",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "píxeles",
+      "Descripcion": "Tamaño de bloque de procesamiento."
+    },
+    {
+      "Metrica": "processing_method",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "texto",
+      "Descripcion": "Descripción del procedimiento de cálculo."
+    },
+    {
+      "Metrica": "regional_identity_check",
+      "Grupo": "Complementarias",
+      "Unidad_referencial": "texto",
+      "Descripcion": "Identidad de control indicada en los archivos fuente."
+    }
+  ]
+}

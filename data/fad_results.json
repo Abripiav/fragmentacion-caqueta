@@ -1,0 +1,2710 @@
+{
+  "years": [
+    2012,
+    2014,
+    2016,
+    2018,
+    2020,
+    2022,
+    2024,
+    2026
+  ],
+  "annual_summary": [
+    {
+      "Anio": 2012,
+      "Foreground_pixeles": 77552690,
+      "Numero_parches": 2074,
+      "Area_media_parche_pix": 37392.81099,
+      "Pixeles_totales": 251595126,
+      "Archivo_fuente": "Caqueta_2012_BinM_FAD_mscale.txt",
+      "FAD_av_mscale": 96.3888,
+      "AVCON_mscale": 72.5678
+    },
+    {
+      "Anio": 2014,
+      "Foreground_pixeles": 76119321,
+      "Numero_parches": 1966,
+      "Area_media_parche_pix": 38717.86419,
+      "Pixeles_totales": 251595126,
+      "Archivo_fuente": "Caqueta_2014_BinM_FAD_mscale.txt",
+      "FAD_av_mscale": 96.5978,
+      "AVCON_mscale": 71.381
+    },
+    {
+      "Anio": 2016,
+      "Foreground_pixeles": 74978851,
+      "Numero_parches": 2126,
+      "Area_media_parche_pix": 35267.56867,
+      "Pixeles_totales": 251595126,
+      "Archivo_fuente": "Caqueta_2016_BinM_FAD_mscale.txt",
+      "FAD_av_mscale": 96.3196,
+      "AVCON_mscale": 70.109
+    },
+    {
+      "Anio": 2018,
+      "Foreground_pixeles": 74431053,
+      "Numero_parches": 2223,
+      "Area_media_parche_pix": 33482.25506,
+      "Pixeles_totales": 251595126,
+      "Archivo_fuente": "Caqueta_2018_BinM_FAD_mscale.txt",
+      "FAD_av_mscale": 96.3502,
+      "AVCON_mscale": 69.6189
+    },
+    {
+      "Anio": 2020,
+      "Foreground_pixeles": 73062328,
+      "Numero_parches": 2130,
+      "Area_media_parche_pix": 34301.56244,
+      "Pixeles_totales": 251595126,
+      "Archivo_fuente": "Caqueta_2020_BinM_FAD_mscale.txt",
+      "FAD_av_mscale": 96.0819,
+      "AVCON_mscale": 68.1484
+    },
+    {
+      "Anio": 2022,
+      "Foreground_pixeles": 71880917,
+      "Numero_parches": 2269,
+      "Area_media_parche_pix": 31679.55796,
+      "Pixeles_totales": 251595126,
+      "Archivo_fuente": "Caqueta_2022_BinM_FAD_mscale.txt",
+      "FAD_av_mscale": 95.8591,
+      "AVCON_mscale": 66.891
+    },
+    {
+      "Anio": 2024,
+      "Foreground_pixeles": 71512491,
+      "Numero_parches": 2286,
+      "Area_media_parche_pix": 31282.80446,
+      "Pixeles_totales": 251595126,
+      "Archivo_fuente": "Caqueta_2024_BinM_FAD_mscale.txt",
+      "FAD_av_mscale": 95.8305,
+      "AVCON_mscale": 66.5283
+    },
+    {
+      "Anio": 2026,
+      "Foreground_pixeles": 70891949,
+      "Numero_parches": 2442,
+      "Area_media_parche_pix": 29030.28215,
+      "Pixeles_totales": 251595126,
+      "Archivo_fuente": "Caqueta_2026_BinM_FAD_mscale.txt",
+      "FAD_av_mscale": 95.7175,
+      "AVCON_mscale": 65.8732
+    }
+  ],
+  "multiscale": [
+    {
+      "Anio": 2012,
+      "Escala": "7x7",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.9346
+    },
+    {
+      "Anio": 2012,
+      "Escala": "13x13",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.1633
+    },
+    {
+      "Anio": 2012,
+      "Escala": "33x33",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.5209
+    },
+    {
+      "Anio": 2012,
+      "Escala": "81x81",
+      "Indicador": "FAD_av",
+      "Valor_pct": 94.8484
+    },
+    {
+      "Anio": 2012,
+      "Escala": "243x243",
+      "Indicador": "FAD_av",
+      "Valor_pct": 93.404
+    },
+    {
+      "Anio": 2012,
+      "Escala": "mscale",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.3888
+    },
+    {
+      "Anio": 2012,
+      "Escala": "7x7",
+      "Indicador": "AVCON",
+      "Valor_pct": 74.4845
+    },
+    {
+      "Anio": 2012,
+      "Escala": "13x13",
+      "Indicador": "AVCON",
+      "Valor_pct": 73.9037
+    },
+    {
+      "Anio": 2012,
+      "Escala": "33x33",
+      "Indicador": "AVCON",
+      "Valor_pct": 72.6673
+    },
+    {
+      "Anio": 2012,
+      "Escala": "81x81",
+      "Indicador": "AVCON",
+      "Valor_pct": 71.4081
+    },
+    {
+      "Anio": 2012,
+      "Escala": "243x243",
+      "Indicador": "AVCON",
+      "Valor_pct": 70.3207
+    },
+    {
+      "Anio": 2012,
+      "Escala": "mscale",
+      "Indicador": "AVCON",
+      "Valor_pct": 72.5678
+    },
+    {
+      "Anio": 2014,
+      "Escala": "7x7",
+      "Indicador": "FAD_av",
+      "Valor_pct": 99.0183
+    },
+    {
+      "Anio": 2014,
+      "Escala": "13x13",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.2984
+    },
+    {
+      "Anio": 2014,
+      "Escala": "33x33",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.7463
+    },
+    {
+      "Anio": 2014,
+      "Escala": "81x81",
+      "Indicador": "FAD_av",
+      "Valor_pct": 95.1434
+    },
+    {
+      "Anio": 2014,
+      "Escala": "243x243",
+      "Indicador": "FAD_av",
+      "Valor_pct": 93.7036
+    },
+    {
+      "Anio": 2014,
+      "Escala": "mscale",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.5978
+    },
+    {
+      "Anio": 2014,
+      "Escala": "7x7",
+      "Indicador": "AVCON",
+      "Valor_pct": 73.1696
+    },
+    {
+      "Anio": 2014,
+      "Escala": "13x13",
+      "Indicador": "AVCON",
+      "Valor_pct": 72.6377
+    },
+    {
+      "Anio": 2014,
+      "Escala": "33x33",
+      "Indicador": "AVCON",
+      "Valor_pct": 71.4907
+    },
+    {
+      "Anio": 2014,
+      "Escala": "81x81",
+      "Indicador": "AVCON",
+      "Valor_pct": 70.3063
+    },
+    {
+      "Anio": 2014,
+      "Escala": "243x243",
+      "Indicador": "AVCON",
+      "Valor_pct": 69.2424
+    },
+    {
+      "Anio": 2014,
+      "Escala": "mscale",
+      "Indicador": "AVCON",
+      "Valor_pct": 71.381
+    },
+    {
+      "Anio": 2016,
+      "Escala": "7x7",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.9247
+    },
+    {
+      "Anio": 2016,
+      "Escala": "13x13",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.1445
+    },
+    {
+      "Anio": 2016,
+      "Escala": "33x33",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.4809
+    },
+    {
+      "Anio": 2016,
+      "Escala": "81x81",
+      "Indicador": "FAD_av",
+      "Valor_pct": 94.7635
+    },
+    {
+      "Anio": 2016,
+      "Escala": "243x243",
+      "Indicador": "FAD_av",
+      "Valor_pct": 93.2004
+    },
+    {
+      "Anio": 2016,
+      "Escala": "mscale",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.3196
+    },
+    {
+      "Anio": 2016,
+      "Escala": "7x7",
+      "Indicador": "AVCON",
+      "Valor_pct": 72.0052
+    },
+    {
+      "Anio": 2016,
+      "Escala": "13x13",
+      "Indicador": "AVCON",
+      "Valor_pct": 71.4373
+    },
+    {
+      "Anio": 2016,
+      "Escala": "33x33",
+      "Indicador": "AVCON",
+      "Valor_pct": 70.2264
+    },
+    {
+      "Anio": 2016,
+      "Escala": "81x81",
+      "Indicador": "AVCON",
+      "Valor_pct": 68.9763
+    },
+    {
+      "Anio": 2016,
+      "Escala": "243x243",
+      "Indicador": "AVCON",
+      "Valor_pct": 67.8386
+    },
+    {
+      "Anio": 2016,
+      "Escala": "mscale",
+      "Indicador": "AVCON",
+      "Valor_pct": 70.109
+    },
+    {
+      "Anio": 2018,
+      "Escala": "7x7",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.9082
+    },
+    {
+      "Anio": 2018,
+      "Escala": "13x13",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.1296
+    },
+    {
+      "Anio": 2018,
+      "Escala": "33x33",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.4936
+    },
+    {
+      "Anio": 2018,
+      "Escala": "81x81",
+      "Indicador": "FAD_av",
+      "Valor_pct": 94.8204
+    },
+    {
+      "Anio": 2018,
+      "Escala": "243x243",
+      "Indicador": "FAD_av",
+      "Valor_pct": 93.3067
+    },
+    {
+      "Anio": 2018,
+      "Escala": "mscale",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.3502
+    },
+    {
+      "Anio": 2018,
+      "Escala": "7x7",
+      "Indicador": "AVCON",
+      "Valor_pct": 71.4672
+    },
+    {
+      "Anio": 2018,
+      "Escala": "13x13",
+      "Indicador": "AVCON",
+      "Valor_pct": 70.9046
+    },
+    {
+      "Anio": 2018,
+      "Escala": "33x33",
+      "Indicador": "AVCON",
+      "Valor_pct": 69.7225
+    },
+    {
+      "Anio": 2018,
+      "Escala": "81x81",
+      "Indicador": "AVCON",
+      "Valor_pct": 68.5136
+    },
+    {
+      "Anio": 2018,
+      "Escala": "243x243",
+      "Indicador": "AVCON",
+      "Valor_pct": 67.4198
+    },
+    {
+      "Anio": 2018,
+      "Escala": "mscale",
+      "Indicador": "AVCON",
+      "Valor_pct": 69.6189
+    },
+    {
+      "Anio": 2020,
+      "Escala": "7x7",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.8458
+    },
+    {
+      "Anio": 2020,
+      "Escala": "13x13",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.0154
+    },
+    {
+      "Anio": 2020,
+      "Escala": "33x33",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.2434
+    },
+    {
+      "Anio": 2020,
+      "Escala": "81x81",
+      "Indicador": "FAD_av",
+      "Valor_pct": 94.4091
+    },
+    {
+      "Anio": 2020,
+      "Escala": "243x243",
+      "Indicador": "FAD_av",
+      "Valor_pct": 92.7899
+    },
+    {
+      "Anio": 2020,
+      "Escala": "mscale",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.0819
+    },
+    {
+      "Anio": 2020,
+      "Escala": "7x7",
+      "Indicador": "AVCON",
+      "Valor_pct": 70.1087
+    },
+    {
+      "Anio": 2020,
+      "Escala": "13x13",
+      "Indicador": "AVCON",
+      "Valor_pct": 69.5198
+    },
+    {
+      "Anio": 2020,
+      "Escala": "33x33",
+      "Indicador": "AVCON",
+      "Valor_pct": 68.2629
+    },
+    {
+      "Anio": 2020,
+      "Escala": "81x81",
+      "Indicador": "AVCON",
+      "Valor_pct": 66.9619
+    },
+    {
+      "Anio": 2020,
+      "Escala": "243x243",
+      "Indicador": "AVCON",
+      "Valor_pct": 65.8134
+    },
+    {
+      "Anio": 2020,
+      "Escala": "mscale",
+      "Indicador": "AVCON",
+      "Valor_pct": 68.1484
+    },
+    {
+      "Anio": 2022,
+      "Escala": "7x7",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.7742
+    },
+    {
+      "Anio": 2022,
+      "Escala": "13x13",
+      "Indicador": "FAD_av",
+      "Valor_pct": 97.8944
+    },
+    {
+      "Anio": 2022,
+      "Escala": "33x33",
+      "Indicador": "FAD_av",
+      "Valor_pct": 96.0217
+    },
+    {
+      "Anio": 2022,
+      "Escala": "81x81",
+      "Indicador": "FAD_av",
+      "Valor_pct": 94.0989
+    },
+    {
+      "Anio": 2022,
+      "Escala": "243x243",
+      "Indicador": "FAD_av",
+      "Valor_pct": 92.4031
+    },
+    {
+      "Anio": 2022,
+      "Escala": "mscale",
+      "Indicador": "FAD_av",
+      "Valor_pct": 95.8591
+    },
+    {
+      "Anio": 2022,
+      "Escala": "7x7",
+      "Indicador": "AVCON",
+      "Valor_pct": 68.9251
+    },
+    {
+      "Anio": 2022,
+      "Escala": "13x13",
+      "Indicador": "AVCON",
+      "Valor_pct": 68.3112
+    },
+    {
+      "Anio": 2022,
+      "Escala": "33x33",
+      "Indicador": "AVCON",
+      "Valor_pct": 67.0045
+    },
+    {
+      "Anio": 2022,
+      "Escala": "81x81",
+      "Indicador": "AVCON",
+      "Valor_pct": 65.6627
+    },
+    {
+      "Anio": 2022,
+      "Escala": "243x243",
+      "Indicador": "AVCON",
+      "Valor_pct": 64.4794
+    },
+    {
+      "Anio": 2022,
+      "Escala": "mscale",
+      "Indicador": "AVCON",
+      "Valor_pct": 66.891
+    },
+    {
+      "Anio": 2024,
+      "Escala": "7x7",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.7624
+    },
+    {
+      "Anio": 2024,
+      "Escala": "13x13",
+      "Indicador": "FAD_av",
+      "Valor_pct": 97.8739
+    },
+    {
+      "Anio": 2024,
+      "Escala": "33x33",
+      "Indicador": "FAD_av",
+      "Valor_pct": 95.9878
+    },
+    {
+      "Anio": 2024,
+      "Escala": "81x81",
+      "Indicador": "FAD_av",
+      "Valor_pct": 94.0574
+    },
+    {
+      "Anio": 2024,
+      "Escala": "243x243",
+      "Indicador": "FAD_av",
+      "Valor_pct": 92.3538
+    },
+    {
+      "Anio": 2024,
+      "Escala": "mscale",
+      "Indicador": "FAD_av",
+      "Valor_pct": 95.8305
+    },
+    {
+      "Anio": 2024,
+      "Escala": "7x7",
+      "Indicador": "AVCON",
+      "Valor_pct": 68.5637
+    },
+    {
+      "Anio": 2024,
+      "Escala": "13x13",
+      "Indicador": "AVCON",
+      "Valor_pct": 67.9468
+    },
+    {
+      "Anio": 2024,
+      "Escala": "33x33",
+      "Indicador": "AVCON",
+      "Valor_pct": 66.6375
+    },
+    {
+      "Anio": 2024,
+      "Escala": "81x81",
+      "Indicador": "AVCON",
+      "Valor_pct": 65.2973
+    },
+    {
+      "Anio": 2024,
+      "Escala": "243x243",
+      "Indicador": "AVCON",
+      "Valor_pct": 64.1146
+    },
+    {
+      "Anio": 2024,
+      "Escala": "mscale",
+      "Indicador": "AVCON",
+      "Valor_pct": 66.5283
+    },
+    {
+      "Anio": 2026,
+      "Escala": "7x7",
+      "Indicador": "FAD_av",
+      "Valor_pct": 98.725
+    },
+    {
+      "Anio": 2026,
+      "Escala": "13x13",
+      "Indicador": "FAD_av",
+      "Valor_pct": 97.8093
+    },
+    {
+      "Anio": 2026,
+      "Escala": "33x33",
+      "Indicador": "FAD_av",
+      "Valor_pct": 95.8654
+    },
+    {
+      "Anio": 2026,
+      "Escala": "81x81",
+      "Indicador": "FAD_av",
+      "Valor_pct": 93.8909
+    },
+    {
+      "Anio": 2026,
+      "Escala": "243x243",
+      "Indicador": "FAD_av",
+      "Valor_pct": 92.1822
+    },
+    {
+      "Anio": 2026,
+      "Escala": "mscale",
+      "Indicador": "FAD_av",
+      "Valor_pct": 95.7175
+    },
+    {
+      "Anio": 2026,
+      "Escala": "7x7",
+      "Indicador": "AVCON",
+      "Valor_pct": 67.943
+    },
+    {
+      "Anio": 2026,
+      "Escala": "13x13",
+      "Indicador": "AVCON",
+      "Valor_pct": 67.3128
+    },
+    {
+      "Anio": 2026,
+      "Escala": "33x33",
+      "Indicador": "AVCON",
+      "Valor_pct": 65.975
+    },
+    {
+      "Anio": 2026,
+      "Escala": "81x81",
+      "Indicador": "AVCON",
+      "Valor_pct": 64.6161
+    },
+    {
+      "Anio": 2026,
+      "Escala": "243x243",
+      "Indicador": "AVCON",
+      "Valor_pct": 63.4402
+    },
+    {
+      "Anio": 2026,
+      "Escala": "mscale",
+      "Indicador": "AVCON",
+      "Valor_pct": 65.8732
+    }
+  ],
+  "fragmentation_classes": [
+    {
+      "Anio": 2012,
+      "Escala": "7x7",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2012,
+      "Escala": "13x13",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0002
+    },
+    {
+      "Anio": 2012,
+      "Escala": "33x33",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0053
+    },
+    {
+      "Anio": 2012,
+      "Escala": "81x81",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.1925
+    },
+    {
+      "Anio": 2012,
+      "Escala": "243x243",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.4977
+    },
+    {
+      "Anio": 2012,
+      "Escala": "mscale",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2012,
+      "Escala": "7x7",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.0968
+    },
+    {
+      "Anio": 2012,
+      "Escala": "13x13",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.3436
+    },
+    {
+      "Anio": 2012,
+      "Escala": "33x33",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 1.3606
+    },
+    {
+      "Anio": 2012,
+      "Escala": "81x81",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.5407
+    },
+    {
+      "Anio": 2012,
+      "Escala": "243x243",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 3.012
+    },
+    {
+      "Anio": 2012,
+      "Escala": "mscale",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.6514
+    },
+    {
+      "Anio": 2012,
+      "Escala": "7x7",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 0.8058
+    },
+    {
+      "Anio": 2012,
+      "Escala": "13x13",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 1.3076
+    },
+    {
+      "Anio": 2012,
+      "Escala": "33x33",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.2519
+    },
+    {
+      "Anio": 2012,
+      "Escala": "81x81",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.5355
+    },
+    {
+      "Anio": 2012,
+      "Escala": "243x243",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.9934
+    },
+    {
+      "Anio": 2012,
+      "Escala": "mscale",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.2318
+    },
+    {
+      "Anio": 2012,
+      "Escala": "7x7",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 2.2455
+    },
+    {
+      "Anio": 2012,
+      "Escala": "13x13",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 3.5492
+    },
+    {
+      "Anio": 2012,
+      "Escala": "33x33",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 5.148
+    },
+    {
+      "Anio": 2012,
+      "Escala": "81x81",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.7151
+    },
+    {
+      "Anio": 2012,
+      "Escala": "243x243",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 7.7311
+    },
+    {
+      "Anio": 2012,
+      "Escala": "mscale",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.9886
+    },
+    {
+      "Anio": 2012,
+      "Escala": "7x7",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.218
+    },
+    {
+      "Anio": 2012,
+      "Escala": "13x13",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.9005
+    },
+    {
+      "Anio": 2012,
+      "Escala": "33x33",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 2.8573
+    },
+    {
+      "Anio": 2012,
+      "Escala": "81x81",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 5.7446
+    },
+    {
+      "Anio": 2012,
+      "Escala": "243x243",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 18.9416
+    },
+    {
+      "Anio": 2012,
+      "Escala": "mscale",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 14.9171
+    },
+    {
+      "Anio": 2012,
+      "Escala": "7x7",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 95.6338
+    },
+    {
+      "Anio": 2012,
+      "Escala": "13x13",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 92.8989
+    },
+    {
+      "Anio": 2012,
+      "Escala": "33x33",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 88.3769
+    },
+    {
+      "Anio": 2012,
+      "Escala": "81x81",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 82.2716
+    },
+    {
+      "Anio": 2012,
+      "Escala": "243x243",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 66.8242
+    },
+    {
+      "Anio": 2012,
+      "Escala": "mscale",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 75.2109
+    },
+    {
+      "Anio": 2014,
+      "Escala": "7x7",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2014,
+      "Escala": "13x13",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2014,
+      "Escala": "33x33",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0056
+    },
+    {
+      "Anio": 2014,
+      "Escala": "81x81",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.1979
+    },
+    {
+      "Anio": 2014,
+      "Escala": "243x243",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.5422
+    },
+    {
+      "Anio": 2014,
+      "Escala": "mscale",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2014,
+      "Escala": "7x7",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.0842
+    },
+    {
+      "Anio": 2014,
+      "Escala": "13x13",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.3089
+    },
+    {
+      "Anio": 2014,
+      "Escala": "33x33",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 1.2681
+    },
+    {
+      "Anio": 2014,
+      "Escala": "81x81",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.4522
+    },
+    {
+      "Anio": 2014,
+      "Escala": "243x243",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.9594
+    },
+    {
+      "Anio": 2014,
+      "Escala": "mscale",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.6119
+    },
+    {
+      "Anio": 2014,
+      "Escala": "7x7",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 0.7451
+    },
+    {
+      "Anio": 2014,
+      "Escala": "13x13",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 1.2114
+    },
+    {
+      "Anio": 2014,
+      "Escala": "33x33",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.127
+    },
+    {
+      "Anio": 2014,
+      "Escala": "81x81",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.3143
+    },
+    {
+      "Anio": 2014,
+      "Escala": "243x243",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.6237
+    },
+    {
+      "Anio": 2014,
+      "Escala": "mscale",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.1407
+    },
+    {
+      "Anio": 2014,
+      "Escala": "7x7",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 2.0793
+    },
+    {
+      "Anio": 2014,
+      "Escala": "13x13",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 3.3137
+    },
+    {
+      "Anio": 2014,
+      "Escala": "33x33",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 4.7898
+    },
+    {
+      "Anio": 2014,
+      "Escala": "81x81",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.2048
+    },
+    {
+      "Anio": 2014,
+      "Escala": "243x243",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 7.3399
+    },
+    {
+      "Anio": 2014,
+      "Escala": "mscale",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.4005
+    },
+    {
+      "Anio": 2014,
+      "Escala": "7x7",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.1258
+    },
+    {
+      "Anio": 2014,
+      "Escala": "13x13",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.7668
+    },
+    {
+      "Anio": 2014,
+      "Escala": "33x33",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 2.6876
+    },
+    {
+      "Anio": 2014,
+      "Escala": "81x81",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 5.7635
+    },
+    {
+      "Anio": 2014,
+      "Escala": "243x243",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 19.2489
+    },
+    {
+      "Anio": 2014,
+      "Escala": "mscale",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 14.8282
+    },
+    {
+      "Anio": 2014,
+      "Escala": "7x7",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 95.9655
+    },
+    {
+      "Anio": 2014,
+      "Escala": "13x13",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 93.399
+    },
+    {
+      "Anio": 2014,
+      "Escala": "33x33",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 89.1218
+    },
+    {
+      "Anio": 2014,
+      "Escala": "81x81",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 83.0673
+    },
+    {
+      "Anio": 2014,
+      "Escala": "243x243",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 67.2859
+    },
+    {
+      "Anio": 2014,
+      "Escala": "mscale",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 76.0186
+    },
+    {
+      "Anio": 2016,
+      "Escala": "7x7",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2016,
+      "Escala": "13x13",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0002
+    },
+    {
+      "Anio": 2016,
+      "Escala": "33x33",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0071
+    },
+    {
+      "Anio": 2016,
+      "Escala": "81x81",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.2305
+    },
+    {
+      "Anio": 2016,
+      "Escala": "243x243",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.5775
+    },
+    {
+      "Anio": 2016,
+      "Escala": "mscale",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2016,
+      "Escala": "7x7",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.0984
+    },
+    {
+      "Anio": 2016,
+      "Escala": "13x13",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.3567
+    },
+    {
+      "Anio": 2016,
+      "Escala": "33x33",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 1.4299
+    },
+    {
+      "Anio": 2016,
+      "Escala": "81x81",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.5827
+    },
+    {
+      "Anio": 2016,
+      "Escala": "243x243",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 3.0258
+    },
+    {
+      "Anio": 2016,
+      "Escala": "mscale",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.6979
+    },
+    {
+      "Anio": 2016,
+      "Escala": "7x7",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 0.8186
+    },
+    {
+      "Anio": 2016,
+      "Escala": "13x13",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 1.325
+    },
+    {
+      "Anio": 2016,
+      "Escala": "33x33",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.195
+    },
+    {
+      "Anio": 2016,
+      "Escala": "81x81",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.3863
+    },
+    {
+      "Anio": 2016,
+      "Escala": "243x243",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.6754
+    },
+    {
+      "Anio": 2016,
+      "Escala": "mscale",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.248
+    },
+    {
+      "Anio": 2016,
+      "Escala": "7x7",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 2.255
+    },
+    {
+      "Anio": 2016,
+      "Escala": "13x13",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 3.5467
+    },
+    {
+      "Anio": 2016,
+      "Escala": "33x33",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 5.211
+    },
+    {
+      "Anio": 2016,
+      "Escala": "81x81",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 7.0071
+    },
+    {
+      "Anio": 2016,
+      "Escala": "243x243",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 8.9421
+    },
+    {
+      "Anio": 2016,
+      "Escala": "mscale",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.9115
+    },
+    {
+      "Anio": 2016,
+      "Escala": "7x7",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.207
+    },
+    {
+      "Anio": 2016,
+      "Escala": "13x13",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.9046
+    },
+    {
+      "Anio": 2016,
+      "Escala": "33x33",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 3.0669
+    },
+    {
+      "Anio": 2016,
+      "Escala": "81x81",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 6.6633
+    },
+    {
+      "Anio": 2016,
+      "Escala": "243x243",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 20.3825
+    },
+    {
+      "Anio": 2016,
+      "Escala": "mscale",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 16.4767
+    },
+    {
+      "Anio": 2016,
+      "Escala": "7x7",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 95.621
+    },
+    {
+      "Anio": 2016,
+      "Escala": "13x13",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 92.8667
+    },
+    {
+      "Anio": 2016,
+      "Escala": "33x33",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 88.0901
+    },
+    {
+      "Anio": 2016,
+      "Escala": "81x81",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 81.13
+    },
+    {
+      "Anio": 2016,
+      "Escala": "243x243",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 64.3967
+    },
+    {
+      "Anio": 2016,
+      "Escala": "mscale",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 73.6657
+    },
+    {
+      "Anio": 2018,
+      "Escala": "7x7",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2018,
+      "Escala": "13x13",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0003
+    },
+    {
+      "Anio": 2018,
+      "Escala": "33x33",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.008
+    },
+    {
+      "Anio": 2018,
+      "Escala": "81x81",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.2421
+    },
+    {
+      "Anio": 2018,
+      "Escala": "243x243",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.6071
+    },
+    {
+      "Anio": 2018,
+      "Escala": "mscale",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2018,
+      "Escala": "7x7",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.1072
+    },
+    {
+      "Anio": 2018,
+      "Escala": "13x13",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.3705
+    },
+    {
+      "Anio": 2018,
+      "Escala": "33x33",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 1.4521
+    },
+    {
+      "Anio": 2018,
+      "Escala": "81x81",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.6192
+    },
+    {
+      "Anio": 2018,
+      "Escala": "243x243",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 3.0898
+    },
+    {
+      "Anio": 2018,
+      "Escala": "mscale",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.7367
+    },
+    {
+      "Anio": 2018,
+      "Escala": "7x7",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 0.8288
+    },
+    {
+      "Anio": 2018,
+      "Escala": "13x13",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 1.322
+    },
+    {
+      "Anio": 2018,
+      "Escala": "33x33",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.1317
+    },
+    {
+      "Anio": 2018,
+      "Escala": "81x81",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.2483
+    },
+    {
+      "Anio": 2018,
+      "Escala": "243x243",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.586
+    },
+    {
+      "Anio": 2018,
+      "Escala": "mscale",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.2311
+    },
+    {
+      "Anio": 2018,
+      "Escala": "7x7",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 2.2744
+    },
+    {
+      "Anio": 2018,
+      "Escala": "13x13",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 3.5732
+    },
+    {
+      "Anio": 2018,
+      "Escala": "33x33",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 5.2387
+    },
+    {
+      "Anio": 2018,
+      "Escala": "81x81",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.7962
+    },
+    {
+      "Anio": 2018,
+      "Escala": "243x243",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 8.2384
+    },
+    {
+      "Anio": 2018,
+      "Escala": "mscale",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.6924
+    },
+    {
+      "Anio": 2018,
+      "Escala": "7x7",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.2197
+    },
+    {
+      "Anio": 2018,
+      "Escala": "13x13",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.9398
+    },
+    {
+      "Anio": 2018,
+      "Escala": "33x33",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 3.2925
+    },
+    {
+      "Anio": 2018,
+      "Escala": "81x81",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 7.5896
+    },
+    {
+      "Anio": 2018,
+      "Escala": "243x243",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 22.1464
+    },
+    {
+      "Anio": 2018,
+      "Escala": "mscale",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 16.9279
+    },
+    {
+      "Anio": 2018,
+      "Escala": "7x7",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 95.57
+    },
+    {
+      "Anio": 2018,
+      "Escala": "13x13",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 92.7942
+    },
+    {
+      "Anio": 2018,
+      "Escala": "33x33",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 87.8769
+    },
+    {
+      "Anio": 2018,
+      "Escala": "81x81",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 80.5046
+    },
+    {
+      "Anio": 2018,
+      "Escala": "243x243",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 63.3323
+    },
+    {
+      "Anio": 2018,
+      "Escala": "mscale",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 73.4118
+    },
+    {
+      "Anio": 2020,
+      "Escala": "7x7",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2020,
+      "Escala": "13x13",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0004
+    },
+    {
+      "Anio": 2020,
+      "Escala": "33x33",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.008
+    },
+    {
+      "Anio": 2020,
+      "Escala": "81x81",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.2449
+    },
+    {
+      "Anio": 2020,
+      "Escala": "243x243",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.6723
+    },
+    {
+      "Anio": 2020,
+      "Escala": "mscale",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2020,
+      "Escala": "7x7",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.1093
+    },
+    {
+      "Anio": 2020,
+      "Escala": "13x13",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.3753
+    },
+    {
+      "Anio": 2020,
+      "Escala": "33x33",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 1.4498
+    },
+    {
+      "Anio": 2020,
+      "Escala": "81x81",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.6478
+    },
+    {
+      "Anio": 2020,
+      "Escala": "243x243",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 3.1201
+    },
+    {
+      "Anio": 2020,
+      "Escala": "mscale",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.7297
+    },
+    {
+      "Anio": 2020,
+      "Escala": "7x7",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 0.8723
+    },
+    {
+      "Anio": 2020,
+      "Escala": "13x13",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 1.3874
+    },
+    {
+      "Anio": 2020,
+      "Escala": "33x33",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.2944
+    },
+    {
+      "Anio": 2020,
+      "Escala": "81x81",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.4797
+    },
+    {
+      "Anio": 2020,
+      "Escala": "243x243",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.8334
+    },
+    {
+      "Anio": 2020,
+      "Escala": "mscale",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.296
+    },
+    {
+      "Anio": 2020,
+      "Escala": "7x7",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 2.4248
+    },
+    {
+      "Anio": 2020,
+      "Escala": "13x13",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 3.8678
+    },
+    {
+      "Anio": 2020,
+      "Escala": "33x33",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 5.894
+    },
+    {
+      "Anio": 2020,
+      "Escala": "81x81",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 7.8759
+    },
+    {
+      "Anio": 2020,
+      "Escala": "243x243",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 9.43
+    },
+    {
+      "Anio": 2020,
+      "Escala": "mscale",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 7.5794
+    },
+    {
+      "Anio": 2020,
+      "Escala": "7x7",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.3125
+    },
+    {
+      "Anio": 2020,
+      "Escala": "13x13",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 2.1464
+    },
+    {
+      "Anio": 2020,
+      "Escala": "33x33",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 3.6451
+    },
+    {
+      "Anio": 2020,
+      "Escala": "81x81",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 8.0395
+    },
+    {
+      "Anio": 2020,
+      "Escala": "243x243",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 24.6157
+    },
+    {
+      "Anio": 2020,
+      "Escala": "mscale",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 18.5064
+    },
+    {
+      "Anio": 2020,
+      "Escala": "7x7",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 95.281
+    },
+    {
+      "Anio": 2020,
+      "Escala": "13x13",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 92.2227
+    },
+    {
+      "Anio": 2020,
+      "Escala": "33x33",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 86.7088
+    },
+    {
+      "Anio": 2020,
+      "Escala": "81x81",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 78.7122
+    },
+    {
+      "Anio": 2020,
+      "Escala": "243x243",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 59.3285
+    },
+    {
+      "Anio": 2020,
+      "Escala": "mscale",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 70.8883
+    },
+    {
+      "Anio": 2022,
+      "Escala": "7x7",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2022,
+      "Escala": "13x13",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0005
+    },
+    {
+      "Anio": 2022,
+      "Escala": "33x33",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0094
+    },
+    {
+      "Anio": 2022,
+      "Escala": "81x81",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.2661
+    },
+    {
+      "Anio": 2022,
+      "Escala": "243x243",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.7153
+    },
+    {
+      "Anio": 2022,
+      "Escala": "mscale",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2022,
+      "Escala": "7x7",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.1195
+    },
+    {
+      "Anio": 2022,
+      "Escala": "13x13",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.4089
+    },
+    {
+      "Anio": 2022,
+      "Escala": "33x33",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 1.5734
+    },
+    {
+      "Anio": 2022,
+      "Escala": "81x81",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.8094
+    },
+    {
+      "Anio": 2022,
+      "Escala": "243x243",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 3.3455
+    },
+    {
+      "Anio": 2022,
+      "Escala": "mscale",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.7884
+    },
+    {
+      "Anio": 2022,
+      "Escala": "7x7",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 0.9293
+    },
+    {
+      "Anio": 2022,
+      "Escala": "13x13",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 1.4794
+    },
+    {
+      "Anio": 2022,
+      "Escala": "33x33",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.4415
+    },
+    {
+      "Anio": 2022,
+      "Escala": "81x81",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.751
+    },
+    {
+      "Anio": 2022,
+      "Escala": "243x243",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.9509
+    },
+    {
+      "Anio": 2022,
+      "Escala": "mscale",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.4635
+    },
+    {
+      "Anio": 2022,
+      "Escala": "7x7",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 2.5605
+    },
+    {
+      "Anio": 2022,
+      "Escala": "13x13",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 4.0587
+    },
+    {
+      "Anio": 2022,
+      "Escala": "33x33",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.1014
+    },
+    {
+      "Anio": 2022,
+      "Escala": "81x81",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 7.9935
+    },
+    {
+      "Anio": 2022,
+      "Escala": "243x243",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 9.5159
+    },
+    {
+      "Anio": 2022,
+      "Escala": "mscale",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 8.0405
+    },
+    {
+      "Anio": 2022,
+      "Escala": "7x7",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.3751
+    },
+    {
+      "Anio": 2022,
+      "Escala": "13x13",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 2.2212
+    },
+    {
+      "Anio": 2022,
+      "Escala": "33x33",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 3.613
+    },
+    {
+      "Anio": 2022,
+      "Escala": "81x81",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 7.7899
+    },
+    {
+      "Anio": 2022,
+      "Escala": "243x243",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 24.9286
+    },
+    {
+      "Anio": 2022,
+      "Escala": "mscale",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 18.5969
+    },
+    {
+      "Anio": 2022,
+      "Escala": "7x7",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 95.0155
+    },
+    {
+      "Anio": 2022,
+      "Escala": "13x13",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 91.8312
+    },
+    {
+      "Anio": 2022,
+      "Escala": "33x33",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 86.2614
+    },
+    {
+      "Anio": 2022,
+      "Escala": "81x81",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 78.39
+    },
+    {
+      "Anio": 2022,
+      "Escala": "243x243",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 58.5437
+    },
+    {
+      "Anio": 2022,
+      "Escala": "mscale",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 70.1106
+    },
+    {
+      "Anio": 2024,
+      "Escala": "7x7",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2024,
+      "Escala": "13x13",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0005
+    },
+    {
+      "Anio": 2024,
+      "Escala": "33x33",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.009
+    },
+    {
+      "Anio": 2024,
+      "Escala": "81x81",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.2753
+    },
+    {
+      "Anio": 2024,
+      "Escala": "243x243",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.7413
+    },
+    {
+      "Anio": 2024,
+      "Escala": "mscale",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2024,
+      "Escala": "7x7",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.1183
+    },
+    {
+      "Anio": 2024,
+      "Escala": "13x13",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.4059
+    },
+    {
+      "Anio": 2024,
+      "Escala": "33x33",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 1.5623
+    },
+    {
+      "Anio": 2024,
+      "Escala": "81x81",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.776
+    },
+    {
+      "Anio": 2024,
+      "Escala": "243x243",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 3.2441
+    },
+    {
+      "Anio": 2024,
+      "Escala": "mscale",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.7886
+    },
+    {
+      "Anio": 2024,
+      "Escala": "7x7",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 0.936
+    },
+    {
+      "Anio": 2024,
+      "Escala": "13x13",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 1.4831
+    },
+    {
+      "Anio": 2024,
+      "Escala": "33x33",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.4142
+    },
+    {
+      "Anio": 2024,
+      "Escala": "81x81",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.6346
+    },
+    {
+      "Anio": 2024,
+      "Escala": "243x243",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.9008
+    },
+    {
+      "Anio": 2024,
+      "Escala": "mscale",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.4212
+    },
+    {
+      "Anio": 2024,
+      "Escala": "7x7",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 2.5939
+    },
+    {
+      "Anio": 2024,
+      "Escala": "13x13",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 4.139
+    },
+    {
+      "Anio": 2024,
+      "Escala": "33x33",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.326
+    },
+    {
+      "Anio": 2024,
+      "Escala": "81x81",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 8.3692
+    },
+    {
+      "Anio": 2024,
+      "Escala": "243x243",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 9.7298
+    },
+    {
+      "Anio": 2024,
+      "Escala": "mscale",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 8.0049
+    },
+    {
+      "Anio": 2024,
+      "Escala": "7x7",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.4014
+    },
+    {
+      "Anio": 2024,
+      "Escala": "13x13",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 2.2874
+    },
+    {
+      "Anio": 2024,
+      "Escala": "33x33",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 3.9258
+    },
+    {
+      "Anio": 2024,
+      "Escala": "81x81",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 9.0667
+    },
+    {
+      "Anio": 2024,
+      "Escala": "243x243",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 29.058
+    },
+    {
+      "Anio": 2024,
+      "Escala": "mscale",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 21.2493
+    },
+    {
+      "Anio": 2024,
+      "Escala": "7x7",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 94.9504
+    },
+    {
+      "Anio": 2024,
+      "Escala": "13x13",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 91.6842
+    },
+    {
+      "Anio": 2024,
+      "Escala": "33x33",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 85.7627
+    },
+    {
+      "Anio": 2024,
+      "Escala": "81x81",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 76.8782
+    },
+    {
+      "Anio": 2024,
+      "Escala": "243x243",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 54.326
+    },
+    {
+      "Anio": 2024,
+      "Escala": "mscale",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 67.5359
+    },
+    {
+      "Anio": 2026,
+      "Escala": "7x7",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2026,
+      "Escala": "13x13",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0005
+    },
+    {
+      "Anio": 2026,
+      "Escala": "33x33",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0094
+    },
+    {
+      "Anio": 2026,
+      "Escala": "81x81",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.2898
+    },
+    {
+      "Anio": 2026,
+      "Escala": "243x243",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.7497
+    },
+    {
+      "Anio": 2026,
+      "Escala": "mscale",
+      "Clase_FAD": "Rare",
+      "Proporcion_pct": 0.0001
+    },
+    {
+      "Anio": 2026,
+      "Escala": "7x7",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.1231
+    },
+    {
+      "Anio": 2026,
+      "Escala": "13x13",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.4253
+    },
+    {
+      "Anio": 2026,
+      "Escala": "33x33",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 1.6422
+    },
+    {
+      "Anio": 2026,
+      "Escala": "81x81",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 2.9166
+    },
+    {
+      "Anio": 2026,
+      "Escala": "243x243",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 3.4232
+    },
+    {
+      "Anio": 2026,
+      "Escala": "mscale",
+      "Clase_FAD": "Patchy",
+      "Proporcion_pct": 0.8267
+    },
+    {
+      "Anio": 2026,
+      "Escala": "7x7",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 0.9662
+    },
+    {
+      "Anio": 2026,
+      "Escala": "13x13",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 1.53
+    },
+    {
+      "Anio": 2026,
+      "Escala": "33x33",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.4864
+    },
+    {
+      "Anio": 2026,
+      "Escala": "81x81",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.7099
+    },
+    {
+      "Anio": 2026,
+      "Escala": "243x243",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.968
+    },
+    {
+      "Anio": 2026,
+      "Escala": "mscale",
+      "Clase_FAD": "Transitional",
+      "Proporcion_pct": 2.5244
+    },
+    {
+      "Anio": 2026,
+      "Escala": "7x7",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 2.6651
+    },
+    {
+      "Anio": 2026,
+      "Escala": "13x13",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 4.2419
+    },
+    {
+      "Anio": 2026,
+      "Escala": "33x33",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 6.4232
+    },
+    {
+      "Anio": 2026,
+      "Escala": "81x81",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 8.4642
+    },
+    {
+      "Anio": 2026,
+      "Escala": "243x243",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 9.6607
+    },
+    {
+      "Anio": 2026,
+      "Escala": "mscale",
+      "Clase_FAD": "Dominant",
+      "Proporcion_pct": 8.1395
+    },
+    {
+      "Anio": 2026,
+      "Escala": "7x7",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 1.4373
+    },
+    {
+      "Anio": 2026,
+      "Escala": "13x13",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 2.324
+    },
+    {
+      "Anio": 2026,
+      "Escala": "33x33",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 3.8934
+    },
+    {
+      "Anio": 2026,
+      "Escala": "81x81",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 8.7663
+    },
+    {
+      "Anio": 2026,
+      "Escala": "243x243",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 28.5997
+    },
+    {
+      "Anio": 2026,
+      "Escala": "mscale",
+      "Clase_FAD": "Interior",
+      "Proporcion_pct": 20.912
+    },
+    {
+      "Anio": 2026,
+      "Escala": "7x7",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 94.8082
+    },
+    {
+      "Anio": 2026,
+      "Escala": "13x13",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 91.4784
+    },
+    {
+      "Anio": 2026,
+      "Escala": "33x33",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 85.5454
+    },
+    {
+      "Anio": 2026,
+      "Escala": "81x81",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 76.8533
+    },
+    {
+      "Anio": 2026,
+      "Escala": "243x243",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 54.5987
+    },
+    {
+      "Anio": 2026,
+      "Escala": "mscale",
+      "Clase_FAD": "Intact",
+      "Proporcion_pct": 67.5972
+    }
+  ],
+  "raster_categories": [
+    {
+      "Anio": 2012,
+      "Categoria": "Foreground (2)",
+      "Numero_pixeles": 77552690,
+      "Proporcion_pct": 30.8244
+    },
+    {
+      "Anio": 2012,
+      "Categoria": "Background fragmentador (1)",
+      "Numero_pixeles": 24427853,
+      "Proporcion_pct": 9.7092
+    },
+    {
+      "Anio": 2012,
+      "Categoria": "Background no fragmentador (4)",
+      "Numero_pixeles": 1029472,
+      "Proporcion_pct": 0.4092
+    },
+    {
+      "Anio": 2012,
+      "Categoria": "Missing (0)",
+      "Numero_pixeles": 148585111,
+      "Proporcion_pct": 59.0572
+    },
+    {
+      "Anio": 2012,
+      "Categoria": "Specific background (3)",
+      "Numero_pixeles": 0,
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2014,
+      "Categoria": "Foreground (2)",
+      "Numero_pixeles": 76119321,
+      "Proporcion_pct": 30.2547
+    },
+    {
+      "Anio": 2014,
+      "Categoria": "Background fragmentador (1)",
+      "Numero_pixeles": 25870050,
+      "Proporcion_pct": 10.2824
+    },
+    {
+      "Anio": 2014,
+      "Categoria": "Background no fragmentador (4)",
+      "Numero_pixeles": 1020654,
+      "Proporcion_pct": 0.4057
+    },
+    {
+      "Anio": 2014,
+      "Categoria": "Missing (0)",
+      "Numero_pixeles": 148585101,
+      "Proporcion_pct": 59.0572
+    },
+    {
+      "Anio": 2014,
+      "Categoria": "Specific background (3)",
+      "Numero_pixeles": 0,
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2016,
+      "Categoria": "Foreground (2)",
+      "Numero_pixeles": 74978851,
+      "Proporcion_pct": 29.8014
+    },
+    {
+      "Anio": 2016,
+      "Categoria": "Background fragmentador (1)",
+      "Numero_pixeles": 27057513,
+      "Proporcion_pct": 10.7544
+    },
+    {
+      "Anio": 2016,
+      "Categoria": "Background no fragmentador (4)",
+      "Numero_pixeles": 973661,
+      "Proporcion_pct": 0.387
+    },
+    {
+      "Anio": 2016,
+      "Categoria": "Missing (0)",
+      "Numero_pixeles": 148585101,
+      "Proporcion_pct": 59.0572
+    },
+    {
+      "Anio": 2016,
+      "Categoria": "Specific background (3)",
+      "Numero_pixeles": 0,
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2018,
+      "Categoria": "Foreground (2)",
+      "Numero_pixeles": 74431053,
+      "Proporcion_pct": 29.5837
+    },
+    {
+      "Anio": 2018,
+      "Categoria": "Background fragmentador (1)",
+      "Numero_pixeles": 27602622,
+      "Proporcion_pct": 10.971
+    },
+    {
+      "Anio": 2018,
+      "Categoria": "Background no fragmentador (4)",
+      "Numero_pixeles": 976353,
+      "Proporcion_pct": 0.3881
+    },
+    {
+      "Anio": 2018,
+      "Categoria": "Missing (0)",
+      "Numero_pixeles": 148585098,
+      "Proporcion_pct": 59.0572
+    },
+    {
+      "Anio": 2018,
+      "Categoria": "Specific background (3)",
+      "Numero_pixeles": 0,
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2020,
+      "Categoria": "Foreground (2)",
+      "Numero_pixeles": 73062328,
+      "Proporcion_pct": 29.0396
+    },
+    {
+      "Anio": 2020,
+      "Categoria": "Background fragmentador (1)",
+      "Numero_pixeles": 28962024,
+      "Proporcion_pct": 11.5114
+    },
+    {
+      "Anio": 2020,
+      "Categoria": "Background no fragmentador (4)",
+      "Numero_pixeles": 985676,
+      "Proporcion_pct": 0.3918
+    },
+    {
+      "Anio": 2020,
+      "Categoria": "Missing (0)",
+      "Numero_pixeles": 148585098,
+      "Proporcion_pct": 59.0572
+    },
+    {
+      "Anio": 2020,
+      "Categoria": "Specific background (3)",
+      "Numero_pixeles": 0,
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2022,
+      "Categoria": "Foreground (2)",
+      "Numero_pixeles": 71880917,
+      "Proporcion_pct": 28.5701
+    },
+    {
+      "Anio": 2022,
+      "Categoria": "Background fragmentador (1)",
+      "Numero_pixeles": 30170224,
+      "Proporcion_pct": 11.9916
+    },
+    {
+      "Anio": 2022,
+      "Categoria": "Background no fragmentador (4)",
+      "Numero_pixeles": 958887,
+      "Proporcion_pct": 0.3811
+    },
+    {
+      "Anio": 2022,
+      "Categoria": "Missing (0)",
+      "Numero_pixeles": 148585098,
+      "Proporcion_pct": 59.0572
+    },
+    {
+      "Anio": 2022,
+      "Categoria": "Specific background (3)",
+      "Numero_pixeles": 0,
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2024,
+      "Categoria": "Foreground (2)",
+      "Numero_pixeles": 71512491,
+      "Proporcion_pct": 28.4236
+    },
+    {
+      "Anio": 2024,
+      "Categoria": "Background fragmentador (1)",
+      "Numero_pixeles": 30508973,
+      "Proporcion_pct": 12.1262
+    },
+    {
+      "Anio": 2024,
+      "Categoria": "Background no fragmentador (4)",
+      "Numero_pixeles": 988564,
+      "Proporcion_pct": 0.3929
+    },
+    {
+      "Anio": 2024,
+      "Categoria": "Missing (0)",
+      "Numero_pixeles": 148585098,
+      "Proporcion_pct": 59.0572
+    },
+    {
+      "Anio": 2024,
+      "Categoria": "Specific background (3)",
+      "Numero_pixeles": 0,
+      "Proporcion_pct": 0
+    },
+    {
+      "Anio": 2026,
+      "Categoria": "Foreground (2)",
+      "Numero_pixeles": 70891949,
+      "Proporcion_pct": 28.177
+    },
+    {
+      "Anio": 2026,
+      "Categoria": "Background fragmentador (1)",
+      "Numero_pixeles": 31106796,
+      "Proporcion_pct": 12.3638
+    },
+    {
+      "Anio": 2026,
+      "Categoria": "Background no fragmentador (4)",
+      "Numero_pixeles": 1011283,
+      "Proporcion_pct": 0.4019
+    },
+    {
+      "Anio": 2026,
+      "Categoria": "Missing (0)",
+      "Numero_pixeles": 148585098,
+      "Proporcion_pct": 59.0572
+    },
+    {
+      "Anio": 2026,
+      "Categoria": "Specific background (3)",
+      "Numero_pixeles": 0,
+      "Proporcion_pct": 0
+    }
+  ],
+  "metadata": [
+    {
+      "Anio": 2012,
+      "Archivo_fuente": "Caqueta_2012_BinM_FAD_mscale.txt",
+      "Ruta_raster_origen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\0_Bin_Mask\\Caqueta_2012_BinM.tif",
+      "Conectividad": "8-neighbor",
+      "Escalas_reportadas": "7x7; 13x13; 33x33; 81x81; 243x243; multiscale",
+      "Observacion": "Counts and percentages transcribed from source TXT"
+    },
+    {
+      "Anio": 2014,
+      "Archivo_fuente": "Caqueta_2014_BinM_FAD_mscale.txt",
+      "Ruta_raster_origen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\0_Bin_Mask\\Caqueta_2014_BinM.tif",
+      "Conectividad": "8-neighbor",
+      "Escalas_reportadas": "7x7; 13x13; 33x33; 81x81; 243x243; multiscale",
+      "Observacion": "Counts and percentages transcribed from source TXT"
+    },
+    {
+      "Anio": 2016,
+      "Archivo_fuente": "Caqueta_2016_BinM_FAD_mscale.txt",
+      "Ruta_raster_origen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\0_Bin_Mask\\Caqueta_2016_BinM.tif",
+      "Conectividad": "8-neighbor",
+      "Escalas_reportadas": "7x7; 13x13; 33x33; 81x81; 243x243; multiscale",
+      "Observacion": "Counts and percentages transcribed from source TXT"
+    },
+    {
+      "Anio": 2018,
+      "Archivo_fuente": "Caqueta_2018_BinM_FAD_mscale.txt",
+      "Ruta_raster_origen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\0_Bin_Mask\\Caqueta_2018_BinM.tif",
+      "Conectividad": "8-neighbor",
+      "Escalas_reportadas": "7x7; 13x13; 33x33; 81x81; 243x243; multiscale",
+      "Observacion": "Counts and percentages transcribed from source TXT"
+    },
+    {
+      "Anio": 2020,
+      "Archivo_fuente": "Caqueta_2020_BinM_FAD_mscale.txt",
+      "Ruta_raster_origen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\0_Bin_Mask\\Caqueta_2020_BinM.tif",
+      "Conectividad": "8-neighbor",
+      "Escalas_reportadas": "7x7; 13x13; 33x33; 81x81; 243x243; multiscale",
+      "Observacion": "Counts and percentages transcribed from source TXT"
+    },
+    {
+      "Anio": 2022,
+      "Archivo_fuente": "Caqueta_2022_BinM_FAD_mscale.txt",
+      "Ruta_raster_origen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\0_Bin_Mask\\Caqueta_2022_BinM.tif",
+      "Conectividad": "8-neighbor",
+      "Escalas_reportadas": "7x7; 13x13; 33x33; 81x81; 243x243; multiscale",
+      "Observacion": "Counts and percentages transcribed from source TXT"
+    },
+    {
+      "Anio": 2024,
+      "Archivo_fuente": "Caqueta_2024_BinM_FAD_mscale.txt",
+      "Ruta_raster_origen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\0_Bin_Mask\\Caqueta_2024_BinM.tif",
+      "Conectividad": "8-neighbor",
+      "Escalas_reportadas": "7x7; 13x13; 33x33; 81x81; 243x243; multiscale",
+      "Observacion": "Counts and percentages transcribed from source TXT"
+    },
+    {
+      "Anio": 2026,
+      "Archivo_fuente": "Caqueta_2026_BinM_FAD_mscale.txt",
+      "Ruta_raster_origen": "E:\\0_SINCHI_ARPA\\3_Demostracion\\0_Bin_Mask\\Caqueta_2026_BinM.tif",
+      "Conectividad": "8-neighbor",
+      "Escalas_reportadas": "7x7; 13x13; 33x33; 81x81; 243x243; multiscale",
+      "Observacion": "Counts and percentages transcribed from source TXT"
+    }
+  ]
+}
